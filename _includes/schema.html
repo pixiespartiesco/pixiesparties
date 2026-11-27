@@ -101,6 +101,21 @@
     ]
   },
   {% endif %}
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": {{ "/#booking" | absolute_url | jsonify }},
+      "actionPlatform": [
+        "http://schema.org/DesktopWebPlatform",
+        "http://schema.org/MobileWebPlatform"
+      ]
+    },
+    "result": {
+      "@type": "Reservation",
+      "name": "Check Real-Time Character Party Availability & Book Online"
+    }
+  },
   {% if review_count > 0 %}
   "aggregateRating": {
     "@type": "AggregateRating",

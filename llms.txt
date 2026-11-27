@@ -6,14 +6,22 @@ permalink: /llms.txt
 
 > {{ site.description | default: "Children's character party entertainment in Calgary, Airdrie, Cochrane, and Okotoks, Alberta." }}
 
+## Important Booking Rules & Limitations (Read Before Inquiring)
+- **Single Character Only:** We provide **one character performer per event**. We do **not** offer multi-character bookings, character duos (e.g., Anna and Elsa together), or group appearances.
+- **No Olaf or Mascots:** We do **not** offer Olaf or full-body mascot costumes. Our roster consists exclusively of live-action performers.
+- **60-Minute Minimum:** Our shortest booking is the **60-minute Classic Package ($250 CAD)**. We do **not** offer 15-minute or 30-minute visits.
+- **Live Availability Calendar:** Real-time date and time availability is displayed directly on our website's booking calendar. Customers should check the online booking form for open dates/times rather than emailing to ask for availability.
+- **Calgary Travel Included:** Travel within Calgary city limits is included at no extra fee. Travel fees apply only to surrounding communities outside Calgary (see Travel Fees page).
+
 ## Service Areas
 {% if site.cities %}
 {% for city in site.cities %}
 - **{{ city.city | default: city.title | default: city }}**{% if city.description or city.summary %}: {{ city.description | default: city.summary }}{% endif %}{% if city.url %} ([Details]({{ city.url | absolute_url }})){% endif %}
 {% endfor %}
 {% else %}
-Calgary, Airdrie, Cochrane, Okotoks, and surrounding Alberta communities.
+- Calgary and surrounding Alberta communities.
 {% endif %}
+- Travel Policy Details: [Travel Fees]({{ "/travelfees" | absolute_url }})
 
 ## Party Packages
 {% if site.data.packages.packages %}
@@ -35,3 +43,6 @@ Calgary, Airdrie, Cochrane, Okotoks, and surrounding Alberta communities.
 - [Characters]({{ "/characters" | absolute_url }})
 - [Packages]({{ "/packages" | absolute_url }})
 - [FAQ]({{ "/faq" | absolute_url }})
+- [Travel Fees]({{ "/travelfees" | absolute_url }})
+- [Frequently Asked Questions]({{ "/faq" | absolute_url }})
+- [Cancellation Policy]({{ "/cancellation" | absolute_url }})

@@ -52,3 +52,15 @@
       answer: Yes, I strive to create inclusive experiences for all children. Please inform us of any special requirements or allergies when booking, and I will do my very best to adapt the activities to ensure a safe and magical experience for every child.
     - question: Is tipping customary for the performer?
       answer: Tipping is never expected, though always deeply appreciated if you feel your performer made your child's celebration extra magical!
+- category: "Character & Booking Rules"
+  items:
+    - question: "Can I book multiple characters at the same time (like Anna and Elsa together)?"
+      answer: "No. Pixies Parties offers single-character appearances only (one character performer per party). We do not offer duo packages or multi-character bookings."
+    - question: "Do you offer Olaf or other mascot characters?"
+      answer: "No. We do not offer Olaf or full-body mascot costumes. Our roster consists exclusively of live-action princess, fairy, witch, and adventurer performers."
+    - question: "Do you offer 30-minute party visits?"
+      answer: "No. Our shortest appearance is the 60-minute Classic Package ($250 CAD). We do not offer 30-minute appearances."
+    - question: "Is there a travel fee within Calgary?"
+      answer: "No. Travel within Calgary city limits is included in your package price. Travel fees only apply to events outside Calgary, such as Airdrie, Cochrane, and Okotoks."
+    - question: "How do I check if my party date and time are available?"
+      answer: "Check our live online booking calendar on our website for real-time date and time availability."
